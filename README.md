@@ -15,7 +15,7 @@ helm repo add ammarlakis https://ammarlakis.github.io/helm-charts/
 Below is the list of Helm charts available in this repository:
   - **[garage](https://garagehq.deuxfleurs.fr/)**: latest version `0.10.7`
   - **[homeassistant](https://github.com/ammarlakis/home-assistant-chart)**: latest version `1.0.3`
-  - **[kavita](https://www.kavitareader.com/)**: latest version `0.1.1`
+  - **[kavita](https://www.kavitareader.com/)**: latest version `0.1.2`
   - **[koreader-sync-server](https://github.com/ammarlakis/koreader-sync-server-chart)**: latest version `0.1.1`
   - **[paperless-wsd-bridge](https://github.com/ammarlakis/paperless-wsd-bridge)**: latest version `0.1.6`
   - **[twenty](https://twenty.com)**: latest version `0.1.12`

@@ -710,4 +710,21 @@ entries:
       digest: fe1e683742ffe11ffd7fde4e83611e20a2e9e42ea137a8d6e83c7fafbcdd95ee
       urls:
         - https://github.com/ammarlakis/kavita-chart/releases/download/v0.1.1/kavita-0.1.1.tgz
-generated: "2026-12-13T00:43:39.522731469+00:00"
+    - apiVersion: v2
+      appVersion: 0.9.2.0
+      description: Kavita reading server
+      home: https://www.kavitareader.com/
+      maintainers:
+        - name: ammarlakis
+          url: https://github.com/ammarlakis
+      name: kavita
+      sources:
+        - https://github.com/Kareadita/Kavita
+        - https://wiki.kavitareader.com/
+      type: application
+      version: 0.1.2
+      created: "2026-12-23T01:54:54.840257389+00:00"
+      digest: a04f1085fd264bcc6a079dac4cdad59990990656c37dc309dac6addf86aa0fce
+      urls:
+        - https://github.com/ammarlakis/kavita-chart/releases/download/v0.1.2/kavita-0.1.2.tgz
+generated: "2026-12-23T01:54:54.893432369+00:00"
