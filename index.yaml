@@ -691,6 +691,22 @@ entries:
       digest: aa6a3f9ddea085518923381484d80116f04d89c3a63710fc5f4c1f07a76058ed
       urls:
         - https://github.com/ammarlakis/twenty-crm-chart/releases/download/v0.1.13/twenty-0.1.13.tgz
+    - apiVersion: v2
+      appVersion: v2.75.0
+      description: Twenty CRM
+      home: https://twenty.com
+      maintainers:
+        - name: ammarlakis
+          url: https://github.com/ammarlakis
+      name: twenty
+      sources:
+        - https://github.com/twentyhq/twenty
+      type: application
+      version: 0.1.14
+      created: "2026-12-25T20:00:08.525128494+00:00"
+      digest: 99cba3f28e1fcf8473c54f15a35e20b0e04f83e41309e28f0d71415e427b6455
+      urls:
+        - https://github.com/ammarlakis/twenty-crm-chart/releases/download/v0.1.14/twenty-0.1.14.tgz
   kavita:
     - apiVersion: v2
       appVersion: v0.9.0.2
@@ -743,4 +759,4 @@ entries:
       digest: a04f1085fd264bcc6a079dac4cdad59990990656c37dc309dac6addf86aa0fce
       urls:
         - https://github.com/ammarlakis/kavita-chart/releases/download/v0.1.2/kavita-0.1.2.tgz
-generated: "2026-12-23T01:58:42.797606156+00:00"
+generated: "2026-12-25T20:00:08.597386824+00:00"
